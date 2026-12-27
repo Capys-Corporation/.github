@@ -25,6 +25,10 @@ Capys Corporation is a South African company that makes apps and software for bu
 </tr>
 </table>
 
+## Free 3D models from South Africa
+
+<a href="https://capys-corporation.github.io/mzansi-kit/"><img src="https://raw.githubusercontent.com/Capys-Corporation/mzansi-kit/main/docs/front/share.jpg" alt="People, a minibus taxi, animals and a jacaranda from the free model pack mzansi-kit" width="100%"></a><br><strong><a href="https://github.com/Capys-Corporation/mzansi-kit">mzansi-kit</a></strong><br>People, minibus taxis, spaza shops, homes, animals, food and trees for your game, film, app or lesson. Free, also in paid work; all we ask is our name in your credits. <a href="https://capys-corporation.github.io/mzansi-kit/">Walk down the street and pick what you like</a>.
+
 ## Free tools for developers
 
 <table>
