@@ -1,6 +1,6 @@
 <a href="https://capyscorporation.co.za"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Capys-Corporation/.github/main/profile/assets/banner-dark.png"><img src="https://raw.githubusercontent.com/Capys-Corporation/.github/main/profile/assets/banner-light.png" alt="Capys Corporation. We make apps in South Africa." width="100%"></picture></a>
 
-Capys Corporation is a South African company that makes apps and software for businesses and families. These ten are open to the public today.
+Capys Corporation is a South African company that makes apps and software for businesses and families. These nine are open to the public today.
 
 <table>
 <tr>
@@ -21,7 +21,6 @@ Capys Corporation is a South African company that makes apps and software for bu
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://opentax.co.za"><img src="https://raw.githubusercontent.com/Capys-Corporation/.github/main/profile/assets/opentax.jpg" alt="OpenTax-SA" width="100%"></a><br><strong><a href="https://opentax.co.za">OpenTax-SA</a></strong> (demo)<br>A working example of how a national tax system could take in returns. Made-up data only, and not part of SARS.</td>
-<td width="50%" valign="top"><a href="https://testguardian.co.za"><img src="https://raw.githubusercontent.com/Capys-Corporation/.github/main/profile/assets/testguardian.jpg" alt="Test Guardian" width="100%"></a><br><strong><a href="https://testguardian.co.za">Test Guardian</a></strong> (public beta)<br>Collects feedback from your users and prepares the fix for a developer to approve.</td>
 </tr>
 </table>
 
